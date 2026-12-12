@@ -2,7 +2,7 @@
 	caste_name = "Puppeteer"
 	display_name = "Puppeteer"
 	upgrade_name = ""
-	caste_desc = "An alien creature of terrifying display, it has a tail adorned with needles that drips a strange chemical and elongated claws."
+	caste_desc = "An alien creature of terrifying display, it has a tail adorned with needles that drips a strange chemical and elongated claws. It slowly regenerates biomass over time."
 	base_strain_type = /mob/living/carbon/xenomorph/puppeteer
 	caste_type_path = /mob/living/carbon/xenomorph/puppeteer
 	primordial_message = "The organics will tremble at our swarm. We are legion."
@@ -13,8 +13,8 @@
 	speed = -0.8
 	melee_damage = 18
 	plasma_max = 750
-	plasma_gain = 0
-	plasma_regen_limit = 0
+	plasma_gain = 10
+	plasma_regen_limit = 1
 	plasma_icon_state = "fury"
 	max_health = 365
 	upgrade_threshold = TIER_TWO_THRESHOLD
